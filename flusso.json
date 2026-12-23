@@ -2,7 +2,7 @@
   "schema": "flusso.strategy/v1",
   "name": "Prediction Market Entertainment",
   "summary": "Buy both sides of one awards or box-office question across Polymarket and Kalshi when the two prices leave a gap.",
-  "kind": "strategy",
+  "kind": "prompt",
   "version": "1.0.0",
   "markets": [
     "prediction-markets"
