@@ -20,7 +20,7 @@
     {"id":"filter","kind":"compute","title":"Keep entertainment contracts only","group":"screen","in":["polymarket","kalshi"]},
     {"id":"fresh","kind":"condition","title":"Complete data within 5 minutes?","group":"screen"},
     {"id":"gap","kind":"condition","title":"Can either direction cost less than $1?","group":"screen","detail":["Compare opposing asks in USD","Recheck actual fees and size after review"]},
-    {"id":"same","kind":"ai_decision","title":"Same real-world outcome on both venues?","emphasis":"key","group":"review","detail":["Show, award, release and nominee matched by meaning","Settlement source and timing reconciled: ceremony or certification, opening or cumulative"]},
+    {"id":"same","kind":"ai_decision","title":"Same real-world outcome on both venues?","emphasis":"key","group":"review","detail":["Show, award, release and nominee matched by meaning","Settlement source and timing reconciled: ceremony or certification, opening or cumulative","Check publisher, final field and corrections","Test ties and missing reports at cutoff"]},
     {"id":"size","kind":"size","title":"Size equal units from both balances","group":"hedge","in":["hedge","allocation"],"detail":["Keep 10% free per venue and cap A by unused allocation","Cap both buys and fees at 5% of A","Use the largest count within both books and budgets"]},
     {"id":"limits","kind":"risk","title":"Positive net margin at both limits?","group":"hedge","detail":["Books within 30 seconds and both venues funded","No duplicate exposure or pending orders","Reserve both legs within account limits"]},
     {"id":"polymarket-leg","kind":"order","title":"Submit Polymarket limit buy","venue":"polymarket","lane":"polymarket","group":"hedge","side":"buy","orderType":"limit"},

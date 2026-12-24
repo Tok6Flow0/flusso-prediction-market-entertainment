@@ -11,9 +11,11 @@
 
 # Prediction Market Entertainment
 
-Compare two versions of the same question. For a valid hedge, exactly one purchased side must pay a dollar per unit. The first pass looks for a spread between opposing asks. The hard part is proving the contracts resolve on the same fact.
+*The Singers* won an Oscar. A YES on that film lost on Kalshi.
 
-Opening weekend in one territory and cumulative worldwide box office can settle differently. Even a large gap fails that match. Once the rules match, reprice both directions using the quantity the account can fund. A cheap first contract can hide an unprofitable last one.
+The [Academy named two winners](https://www.oscars.org/oscars/ceremonies/2026) for Live Action Short Film in 2026. [Kalshi](https://kalshi.com/markets/kxoscarlasf/live-action-short-film/kxoscarlasf-26) awarded the win to its separate Tie outcome. [Polymarket](https://polymarket.com/event/oscars-2026-best-live-action-short-film-winner) settled *The Singers* as YES. Buying Kalshi YES and Polymarket NO on the same film would have lost both stakes.
+
+This strategy [tests the settlement rules](strategy/research.md) before buying. Exactly one side must pay $1 per matched unit in every permitted outcome. It then prices both directions at the quantity the account can fund, including fees and the cost of reaching deeper orders.
 
 ## Trading rules
 
@@ -31,7 +33,7 @@ Opening weekend in one territory and cumulative worldwide box office can settle 
 
 ## Run the procedure
 
-1. Open [Prediction Market Entertainment in Flusso Community](https://flusso.stream/app/community?repo=Tok6Flow0%2Fflusso-prediction-market-entertainment) and fork version 2.1.0, or give your agent the full [STRATEGY.md](STRATEGY.md). Existing forks keep their saved versions.
+1. Open [Prediction Market Entertainment in Flusso Community](https://flusso.stream/app/community?repo=Tok6Flow0%2Fflusso-prediction-market-entertainment) and fork version 2.2.0, or give your agent the full [STRATEGY.md](STRATEGY.md). Existing forks keep their saved versions.
 2. Select the account, validate the strategy and choose Auto sizing. Kalshi and Polymarket must both accept buys and cancellations on the selected contracts. A single connected venue cannot complete this pair.
 3. Choose the AI runner, cadence and risk limits. Enable the intended mode. In Live, an authorized runner submits qualifying orders. Paper uses simulated balances and fills. Smart Risk can restrict a run to paper or signals.
 4. Check the first receipt for the budget, binding constraint, order state and confirmed fills. With both venues funded, the smaller local balance can still determine the number of pairs.
@@ -52,6 +54,7 @@ Enable **All external plots are mapped** last. Select the study’s alert condit
 | --- | --- |
 | [STRATEGY.md](STRATEGY.md) | Full order, recovery and exit procedure |
 | [Rules](strategy/rules.md) | Entry and management checks |
+| [Research](strategy/research.md) | Free sources and a worked test for conflicting resolutions |
 | [Calculations](strategy/arithmetic.md) | Sizing formulas and worked examples |
 | [Pseudocode](strategy/pseudocode.md) | Decision loop |
 | [Flow chart](strategy/flow.md) and [flow.json](flow.json) | Human and machine-readable flows |

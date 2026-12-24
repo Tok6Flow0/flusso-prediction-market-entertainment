@@ -1,5 +1,7 @@
 # Prediction Market Entertainment rules
 
+Before sizing, use the [research guide](research.md). Check the precise publication, version, release window and fallback deadline. Evaluate shared winners, missing results and corrections before sizing.
+
 | Step | Decision |
 | --- | --- |
 | **Scope** | Awards, box office, releases, music charts, film, television and culture. Filter by category before comparing markets. |

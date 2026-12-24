@@ -1,9 +1,9 @@
 {
   "schema": "flusso.strategy/v1",
   "name": "Prediction Market Entertainment",
-  "summary": "Match awards and release rules, size both venues from spendable funds and buy equal payouts after costs.",
+  "summary": "Test ties, revisions and reporting deadlines before buying matched entertainment outcomes on Kalshi and Polymarket at a positive net margin.",
   "kind": "prompt",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "markets": [
     "prediction-markets"
   ],
