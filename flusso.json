@@ -1,9 +1,9 @@
 {
   "schema": "flusso.strategy/v1",
   "name": "Prediction Market Entertainment",
-  "summary": "Buy matched entertainment contracts on Kalshi and Polymarket with equal payouts and a positive margin after fees.",
+  "summary": "Match awards and release rules, size both venues from spendable funds and buy equal payouts after costs.",
   "kind": "prompt",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "markets": [
     "prediction-markets"
   ],
